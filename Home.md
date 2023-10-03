@@ -20,7 +20,8 @@ Here you'll find detailed guides on how to install, set up, and use the applicat
 
 ## **🛠 Setup:**
 
-Before you can use the application, it's essential to set up the required API keys to interact with Spotify. You can do this in the `.env` file.
+Before you can use the application, it's essential to set up the required API keys to interact with Spotify. You can do this in the `.env` file.  
+On the following page you will find a guide on how to get Spotify credentials. [Obtaining Spotify API Credentials](https://github.com/lakescorp/ArtistCollabMap/wiki/Spotify-credentials)
 
 ---
 
