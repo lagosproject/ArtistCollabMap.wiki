@@ -1,6 +1,6 @@
 # 📚 Artist Network Generator Wiki 📚
 
-## **Desciption:**
+## **Desciption**
 
 Welcome to the Artist Network Generator wiki.
 
@@ -8,7 +8,7 @@ Here you'll find detailed guides on how to install, set up, and use the applicat
 
 ---
 
-## **Installation:**
+## **Installation**
 
 1. Ensure you have Python 3 installed on your machine.
 2. Clone this repository.
@@ -18,14 +18,14 @@ Here you'll find detailed guides on how to install, set up, and use the applicat
 
 ---
 
-## **🛠 Setup:**
+## **🛠 Setup**
 
 Before you can use the application, it's essential to set up the required API keys to interact with Spotify. You can do this in the `.env` file.  
 On the following page you will find a guide on how to get Spotify credentials. [Obtaining Spotify API Credentials](https://github.com/lakescorp/ArtistCollabMap/wiki/Spotify-credentials)
 
 ---
 
-## **🚀 Usage:**
+## **🚀 Usage**
 
 1. Access the application via your web browser.
 2. Enter a Spotify artist's profile URL.
