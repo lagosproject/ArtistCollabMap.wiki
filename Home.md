@@ -1,8 +1,8 @@
-# 📚 Artist Network Generator Wiki 📚
+# 📚 ArtistCollabMap Wiki 📚
 
 ## **Desciption**
 
-Welcome to the Artist Network Generator wiki.
+Welcome to the ArtistCollabMap wiki.
 
 Here you'll find detailed guides on how to install, set up, and use the application.
 
